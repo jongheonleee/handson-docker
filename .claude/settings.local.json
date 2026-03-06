@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(python -m unittest:*)",
+      "Bash(python debug_parse.py:*)",
+      "Bash(wc:*)",
+      "Bash(done)",
+      "Bash(bash verify.sh)",
+      "Bash(bash verify.sh structure)",
+      "Bash(bash -x verify.sh structure)",
+      "Bash(bash verify.sh all)",
+      "Bash(bash -n:*)",
+      "Bash(echo:*)",
+      "Bash(bash verify.sh commands)"
+    ]
+  }
+}
